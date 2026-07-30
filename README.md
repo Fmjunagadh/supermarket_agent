@@ -4,6 +4,12 @@ Runs a kirana store end-to-end from Telegram. No forms, no admin panel — the c
 
 **Telegram bot handle:** `@Firdous_general_store_bot` — *(fill in after deploying; see "Running it" below. BotFather gives you this the moment you create the bot with `/newbot`.)*
 
+## 📐 System Architecture
+![Architecture](docs/architecture.png)
+
+## 🗄️ Database Schema
+![DB Schema](docs/db_schema.png)
+
 ## Harness: OpenAI-compatible tool-use loop, running on Groq (free)
 
 I built the control loop directly on a standard tool-calling chat-completions loop, rather than a packaged agent framework. Reasoning:
